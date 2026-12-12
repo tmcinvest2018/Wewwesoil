@@ -1,0 +1,8 @@
+{
+  "name": "WEWWES Olive Oil",
+  "description": "Official storefront for WEWWES Olive Oil (wewwesoil.com) — 100% organic, cold-pressed extra virgin olive oil, mountain olives, roasted almonds, and traditional amlou from Agourai, Meknes region, Morocco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

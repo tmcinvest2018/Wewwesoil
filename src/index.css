@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --wewwes-canvas: #F7F3EC;
+    --wewwes-surface: #EFE8DC;
+    --wewwes-card: #FDFBF7;
+    --wewwes-olive: #2F4226;
+    --wewwes-olive-hover: #24341D;
+    --wewwes-olive-soft: #4A613B;
+    --wewwes-gold: #A67B38;
+    --wewwes-ink: #1F241B;
+    --wewwes-muted: #5C6354;
+    --wewwes-border: #DDD5C7;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    background-color: var(--wewwes-canvas);
+    color: var(--wewwes-ink);
+  }
+}
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-olive-deep: #2F4226;
+  --color-olive-mid: #4A613B;
+  --color-sand-canvas: #F7F3EC;
+  --color-sand-surface: #EFE8DC;
+  --color-sand-card: #FDFBF7;
+  --color-harvest-gold: #A67B38;
+  --color-earth-ink: #1F241B;
+  --color-earth-muted: #5C6354;
+}
+
+.dir-rtl {
+  direction: rtl;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
